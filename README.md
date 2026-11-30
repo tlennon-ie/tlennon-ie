@@ -6,7 +6,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-thomaslennon-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://ie.linkedin.com/in/thomaslennon-)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-tlennon--ie-FFD21E?style=flat-square)](https://huggingface.co/tlennon-ie)
 
-I'm an **AI Product Leader** at **Workday**, where I own the strategy for **Contract Intelligence (Evisort)** — building the future of **agentic AI** and **document intelligence** for enterprise legal and procurement teams. On the side I **train diffusion models, write ComfyUI nodes, and ship open-source AI tools**, so my product instincts stay grounded in what the technology can really do.
+I'm an **AI Product Leader** and tech enthusiast , — exploring the future of **agentic AI** for professional and personal use. 
 
 ## 🛠️ Building
 
@@ -22,7 +22,7 @@ I'm an **AI Product Leader** at **Workday**, where I own the strategy for **Cont
 
 ## 💼 Now
 
-**Senior AI Product Manager** @ **Workday** (Evisort) · prev. **Broadcom** (VMware) · **Electronic Arts**
+**AI Product** @ **Workday** (Evisort) · prev. **Broadcom** (VMware) · **Electronic Arts**
 
 ## 📊 GitHub
 
